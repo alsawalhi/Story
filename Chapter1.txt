@@ -1,5 +1,2 @@
-<<<<<<< HEAD
-hi there
-=======
-HI There
->>>>>>> a6d3cbc (Chapter1 &2)
+This is another version - version 2 of the Chapter1.txt
+
